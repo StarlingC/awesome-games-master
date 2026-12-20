@@ -202,6 +202,7 @@ Icon|Meaning
 * [Auferet](https://auferet.com) - :robot: AI game master with persistent memory for your characters and uploaded lore; solo or multiplayer, with 5e and Pathfinder 2e modes.
 * [Awesome Worldbuilding Lore Tools](https://github.com/grades2018/awesome-worldbuilding-lore-tools) - A curated list of worldbuilding wikis, map makers, name and language generators, timeline tools, and AI writing suites for keeping a setting's lore consistent.
 * [Dialects archive](https://www.dialectsarchive.com/) - A library of thousands of recordings of different accents.
+* [DICE LINKED](https://dicelinked.com/) - :money_with_wings: Free multiplayer dice roller for tabletop groups: create a room, share a link or QR code, and everyone sees the same roll at the same moment. No account needed; not a virtual tabletop.
 
 ## Subreddits
 * [Reddit character art](https://www.reddit.com/r/characterdrawing) - A subreddit for character art designs.
