@@ -122,6 +122,7 @@ Icon|Meaning
 * [DungeonFog](https://www.dungeonfog.com/) - :money_with_wings: An online encounter map builder and partial vtt.
 * [Dungeondraft](https://dungeondraft.net/) - :moneybag: :computer: A dungeon / encounter builder with customisable assets.
 * [MapForge](https://www.mapforge-software.com) - [![Patreon](./images/patreon.svg)](https://www.patreon.com/heruca) :moneybag: :computer: Software for creating dungeons with lots of add-ons and other assets.
+* [Quarry](https://thestoryshack.com/writer/battle-map-maker/) - :money_with_wings: A browser-based battle map editor with PNG export for square, hex or gridless maps.
 * [Textures](https://www.textures.com/) - :money_with_wings: A library of thousands of textures that can be used for terrain.
 * [Tiled Map Editor](https://www.mapeditor.org/) - [:unlock:](https://github.com/mapeditor/tiled) [![Patreon](./images/patreon.svg)](https://www.patreon.com/join/bjorn?) :computer: Tiled is a general purpose tile map editor. It's built to be easy to use, yet flexible enough to work with varying game engines, whether your game is an RPG, platformer or Breakout clone.
 * [Token maker](https://rolladvantage.com/tokenstamp/) - A simple tool for quickly generating tokens from images.
