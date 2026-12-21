@@ -106,6 +106,7 @@ Icon|Meaning
 * [Job board generator](https://www.ionzone.com/rpg/random-job-posting.php) - A graphical job board with fun little quest ideas.
 * [Law generator](https://www.rangen.co.uk/world/lawgen.php) - A random list of potentially legal and illegal things along with punishments.
 * [Not another tavern generator](https://thecoppersanctum.github.io/thecoppersanctum/taverns.html) - More detailed tavern with some settings to tweak.
+* [Realmforge](https://realmforge.conew.app/) - :game_die: :dragon: :robot: Free 5.5e (2024 rules) tools. The adventure generator turns party level, party size and theme into a three-encounter one-shot with stat blocks and a battle map. The NPC generator makes named NPCs to drop into a session.
 * [Spell book generator](https://5emagic.shop/spellbook/generate) - Generate a random level appropriate spell book.
 * [Tavern generator](https://www.herebetaverns.com/tavern-generator) - Random taverns with floorplan, menu, and staff.
 - [The Referee's Data Kit: Free Sampler Workbench](https://hitocase.itch.io/rdk-sampler-workbench) - 🤖 Browse nine system-agnostic random tables, filter entries and select existing results in your browser; includes a link to GM-use notes. Free to use.
