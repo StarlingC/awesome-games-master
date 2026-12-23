@@ -76,6 +76,7 @@ Icon|Meaning
 #### Generating maps
 * [Azgaar's Fantasy map generator](https://azgaar.github.io/Fantasy-Map-Generator/) - [![Patreon](./images/patreon.svg)](https://www.patreon.com/azgaar) :game_die: [:unlock:](https://github.com/Azgaar/Fantasy-Map-Generator) Open source world map generator with a lot of customization.
 * [FantasyGen](https://fantasygen.net/) - :money_with_wings: :game_die: :robot: AI map generator that turns a text prompt or a sketch into battle maps, dungeons, cities, regions and world maps. Exports to Foundry VTT and UVTT on paid plans.
+* [Old-School Dungeon, Cave and Hex Map Generator](https://pipiffy.itch.io/old-school-dungeon-generator) - :money_with_wings: :game_die: :robot: Draws numbered black-and-white dungeon, cave and wilderness hex maps in the browser. The same seed gives the same map again. A paid edition writes the room key.
 * [Watabou](https://watabou.itch.io) - [![Patreon](./images/patreon.svg)](https://www.patreon.com/watawatabou) Home of many procedural generators.
   * [Medieval fantasy city generator](https://watabou.itch.io/medieval-fantasy-city-generator) - :game_die: City generator with several customization options.
   * [Village generator](https://watabou.itch.io/village-generator) - :game_die: Simple village generator.
