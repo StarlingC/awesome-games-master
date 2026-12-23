@@ -56,6 +56,7 @@ Icon|Meaning
 * [GMBinder](https://www.gmbinder.com/) - :money_with_wings: Create homebrew content and browse other creations in a professional format.
 * [Kanka](https://kanka.io/) - :money_with_wings: Kanka is an easy and flexible tool to worldbuild and manage your RPG campaign online. Create and organize people, places, organizations, events and much more.
 * [Lore Forge](https://loreforge.com/) - :money_with_wings: :computer: An app for writers & worldbuilders. Organize your thoughts and cross-reference anything at any time.
+* [LoreMonkey](https://loremonkey.com/) - :money_with_wings: :computer: :robot: Records tabletop sessions from Discord or a microphone, transcribes them on your own Windows PC, and uses AI to write the recap and campaign notes.
 * [Lorevia](https://lorevia.gg/) - :money_with_wings: :robot: Lorevia builds a campaign wiki from the session notes a table already writes. Users paste notes in any state of roughness, and it drafts pages for the NPCs, locations, quests, items, and factions it finds, plus a "story so far" recap.
 * [Mordex](https://mordex.world/) - :money_with_wings: A free, browser-based all-in-one campaign manager: a connected world of NPCs, factions, locations and lore, plus a built-in VTT, combat tracker, session prep and shareable recaps.
 * [Obsidian Portal](https://www.obsidianportal.com/) - :money_with_wings: Obsidian Portal takes the pain out of managing your tabletop RPG.
