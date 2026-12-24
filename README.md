@@ -146,6 +146,7 @@ Icon|Meaning
 ## Running the game
 
 ### VTTs
+* [20 Grimoire](https://20grimoire.com/en/virtual-tabletop/) - :money_with_wings: :computer: :dragon: :robot: Browser-based 5e virtual tabletop with 2D and 3D maps, fog of war, dice and a built-in character sheet, plus an Android app. Available in English, Spanish, Portuguese and French.
 * [Alchemy VTTRPG](https://alchemyrpg.com/) - :money_with_wings: Alchemy is a Virtual Tabletop (VTT) with a focus on cinematic elements, like music and environmental backgrounds, motion overlays, and more.
 * [ArcForge](https://www.myarcforge.com/) - :money_with_wings: :robot: ArcForge is a GM workspace built for tabletop RPG game masters who want to run better sessions without losing immersion. Instead of switching between a dozen browser tabs mid-session, everything you need is in one place.
 * [Astral Tabletop](https://www.astraltabletop.com/) - :money_with_wings: An online platform with built in maps and assets.
