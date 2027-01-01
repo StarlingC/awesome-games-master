@@ -117,6 +117,7 @@ Icon|Meaning
 
 ### Battle / encounter maps
 * [AutoREALM](https://sourceforge.net/projects/autorealm/) - :unlock: AutoREALM is a Free GNU mapping software (a "cartographer") that can design maps of castles, cities, dungeons and more.
+* [Battle Map Generator](https://modelviking.com/battle-map-generator.html) - :game_die: Random furnished maps for 18 kinds of places, by day, torchlight or night. Prints at one inch per square on four sheets, with tokens in the same scale.
 * [Dungeon generator](https://dungen.app/dungen/) - [![Patreon](./images/patreon.svg)](https://www.patreon.com/DungeonChannel) :game_die: Generates random dungeons with some customization.
 * [Dungeon scrawl](https://dungeonscrawl.com/) - [![Patreon](./images/patreon.svg)](https://www.patreon.com/bePatron?u=35362025) Easy to use tool for building simple maps.
 * [DungeonFog](https://www.dungeonfog.com/) - :money_with_wings: An online encounter map builder and partial vtt.
